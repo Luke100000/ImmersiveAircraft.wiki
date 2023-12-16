@@ -22,6 +22,5 @@ The content of the file is a mapping between stats and a **relative improvement*
 * **wind** - controls how much the wind and whether affects the aircraft
 * **friction** - air friction controls the max speed
 * **fuel** - fuel consumption factor
-```
 
 As a reference, here are the inbuilt ones: https://github.com/Luke100000/ImmersiveAircraft/tree/1.19.2/common/src/main/resources/data/immersive_aircraft/aircraft_upgrades
