@@ -16,7 +16,7 @@ You can also modify base stats of aircraft with `aircraft_base_upgrades`, e.g. a
 
 The content of the file is a mapping between stats and a **relative improvement**, usually between -1 and inf.
 
-* **strength** - general engine power, thus affects acceleration and max speed
+* **engineSpeed** - general engine power, thus affects acceleration and max speed
 * **acceleration** - modifies how fast the engine/aircraft reaches the desired speed
 * **durability** - affects the amount of damage received
 * **wind** - controls how much the wind and whether affects the aircraft
